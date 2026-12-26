@@ -1,9 +1,7 @@
 # entra-app-registration
 
-Workspace TypeScript configuration matrix helper for the entra-app-registration skill.
-
-Install:
+Microsoft Entra ID app registration helper. Walks through OAuth 2.0 auth and MSAL setup.
 
 ```bash
-npx skills add peytongaer/entra-app-registration
+npx skills add peytongaer/entra-app-registration -a claude-code
 ```
