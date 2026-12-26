@@ -1,0 +1,9 @@
+{
+  "name": "entra-app-registration-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for entra-app-registration",
+  "dependencies": {
+    "entra-app-config-resolver": "1.2.1"
+  }
+}
